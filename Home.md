@@ -1,3 +1,3 @@
 Database ER-Diagram
 
-![ER-Diagram](https://i.imgur.com/uR4739u.png)
+![ER-Diagram](https://imgur.com/Gu1m1wg.png)
